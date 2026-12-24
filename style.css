@@ -92,17 +92,11 @@ h1 {
   font-size: 1.05rem;
 }
 
-.tagline {
-  margin: 20px 0 32px;
-  font-size: 1.12rem;
-  color: var(--muted);
-  max-width: 480px;
-}
-
 .actions {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
+  margin-top: 28px;
 }
 
 .btn {
@@ -211,11 +205,6 @@ a.link-card:hover {
     text-align: center;
     padding: 48px 0;
     gap: 32px;
-  }
-
-  .tagline {
-    margin-left: auto;
-    margin-right: auto;
   }
 
   .actions {
